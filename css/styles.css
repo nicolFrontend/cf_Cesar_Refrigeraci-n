@@ -53,14 +53,15 @@ img {
 }
 
 .logo {
-    color: #101a30;
-    font-size: 24px;
-    font-weight: bold;
-    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.logo span {
-    color: #078bc0;
+.logo img {
+    max-height: 52px;
+    width: auto;
+    object-fit: contain;
 }
 
 .nav-menu {
